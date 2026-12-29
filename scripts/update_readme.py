@@ -71,7 +71,7 @@ def make_header_desktop_svg():
 '''
 
 def make_header_mobile_svg():
-    return '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1" viewBox="0 0 1 1" aria-hidden="true"></svg>\n'
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1" viewBox="0 0 1000 1" aria-hidden="true"></svg>\n'
 
 def make_row_svg(r):
     name = esc(clip(r["name"], 26))
