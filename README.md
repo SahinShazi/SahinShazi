@@ -1,7 +1,7 @@
-# Hi, I'm Sahin Enam <img src="waving-hand1.gif" width="28" height="28" alt="waving hand"/>
+# Hi, I'm Sahin Shazi <img src="waving-hand1.gif" width="28" height="28" alt="waving hand"/>
 
 <div align="center">
-  <img src="banner.jpg" alt="Sahin Enam" width="100%" />
+  <img src="banner.jpg" alt="Sahin Shazi" width="100%" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=F75C03&center=true&vCenter=true&width=600&lines=Frontend+Developer;Clean+Code+Enthusiast;Building+Modern+Web+Experiences;Always+Learning+%26+Growing" alt="Typing SVG" />
 </div>
 
