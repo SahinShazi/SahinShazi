@@ -23,27 +23,37 @@ I'm a **Frontend Developer** passionate about building modern, responsive websit
 ## 🆕 Latest Projects
 
 <!--START:LATEST-->
-| Project | About | Language | ⭐ | Updated |
-|---|---|---|---|---|
-| [**study-master-android**](https://github.com/SahinShazi/study-master-android) | Study Master — Native Android NCTB Syllabus Tracker (Class 6–HSC) + Admin Contro… | Java | 1 | 2026-12-28 |
-| [**speakwrite-native-android**](https://github.com/SahinShazi/speakwrite-native-android) | Native Android SpeakWrite AI app built with Java and Android Views — no WebView | Java | 0 | 2026-12-28 |
-| [**cloudify-android**](https://github.com/SahinShazi/cloudify-android) | Cloudify — native Android uploader and storage app (Kotlin + Java). Upload, orga… | Kotlin | 0 | 2026-12-26 |
-| [**TempMail**](https://github.com/SahinShazi/TempMail) | — | HTML | 0 | 2026-11-28 |
-| [**HermesAgent**](https://github.com/SahinShazi/HermesAgent) | — | Shell | 0 | 2026-10-22 |
-| [**c-programming-journey**](https://github.com/SahinShazi/c-programming-journey) | A beginner-friendly journey through C programming — learning concepts, writing c… | — | 0 | 2026-09-28 |
+<picture><source media="(max-width: 767px)" srcset="cards/header-mobile.svg"><img src="cards/header.svg" width="100%" alt=""></picture>
+<br>
+<a href="https://github.com/SahinShazi/study-master-android"><picture><source media="(max-width: 767px)" srcset="cards/study-master-android-mobile.svg"><img src="cards/study-master-android-row.svg" width="100%" alt="study-master-android"></picture></a>
+<br>
+<a href="https://github.com/SahinShazi/speakwrite-native-android"><picture><source media="(max-width: 767px)" srcset="cards/speakwrite-native-android-mobile.svg"><img src="cards/speakwrite-native-android-row.svg" width="100%" alt="speakwrite-native-android"></picture></a>
+<br>
+<a href="https://github.com/SahinShazi/cloudify-android"><picture><source media="(max-width: 767px)" srcset="cards/cloudify-android-mobile.svg"><img src="cards/cloudify-android-row.svg" width="100%" alt="cloudify-android"></picture></a>
+<br>
+<a href="https://github.com/SahinShazi/TempMail"><picture><source media="(max-width: 767px)" srcset="cards/TempMail-mobile.svg"><img src="cards/TempMail-row.svg" width="100%" alt="TempMail"></picture></a>
+<br>
+<a href="https://github.com/SahinShazi/HermesAgent"><picture><source media="(max-width: 767px)" srcset="cards/HermesAgent-mobile.svg"><img src="cards/HermesAgent-row.svg" width="100%" alt="HermesAgent"></picture></a>
+<br>
+<a href="https://github.com/SahinShazi/c-programming-journey"><picture><source media="(max-width: 767px)" srcset="cards/c-programming-journey-mobile.svg"><img src="cards/c-programming-journey-row.svg" width="100%" alt="c-programming-journey"></picture></a>
 <!--END:LATEST-->
 
 ## ⭐ Top Projects
 
 <!--START:TOP-->
-| Project | About | Language | ⭐ | Updated |
-|---|---|---|---|---|
-| [**study-master-android**](https://github.com/SahinShazi/study-master-android) | Study Master — Native Android NCTB Syllabus Tracker (Class 6–HSC) + Admin Contro… | Java | 1 | 2026-12-28 |
-| [**Telegram-mini-app**](https://github.com/SahinShazi/Telegram-mini-app) | A Telegram-based earning platform that allows users to generate income by engagi… | HTML | 1 | 2026-03-30 |
-| [**JavaScript-Book**](https://github.com/SahinShazi/JavaScript-Book) | এই রিপোজিটরিতে আমি “মারহাবা জাভা স্ক্রিপ্টে মারো থাবা” বই থেকে প্র্যাকটিস করার জ… | JavaScript | 1 | 2026-03-28 |
-| [**JavaScript-Projects**](https://github.com/SahinShazi/JavaScript-Projects) | I’m building and uploading small projects using HTML, CSS, and JavaScript in thi… | HTML | 1 | 2025-12-16 |
-| [**Machine-Learning-with-Python**](https://github.com/SahinShazi/Machine-Learning-with-Python) | এই রিপোজিটরিতে আমি মেশিন লার্নিং কোর্স থেকে শেখা সকল বিষয়, টিউটোরিয়াল এবং সমস্… | — | 1 | 2025-12-14 |
-| [**JavaScript-learning**](https://github.com/SahinShazi/JavaScript-learning) | Please ignore this! Just practice purpose! | JavaScript | 1 | 2025-11-01 |
+<picture><source media="(max-width: 767px)" srcset="cards/header-mobile.svg"><img src="cards/header.svg" width="100%" alt=""></picture>
+<br>
+<a href="https://github.com/SahinShazi/study-master-android"><picture><source media="(max-width: 767px)" srcset="cards/study-master-android-mobile.svg"><img src="cards/study-master-android-row.svg" width="100%" alt="study-master-android"></picture></a>
+<br>
+<a href="https://github.com/SahinShazi/Telegram-mini-app"><picture><source media="(max-width: 767px)" srcset="cards/Telegram-mini-app-mobile.svg"><img src="cards/Telegram-mini-app-row.svg" width="100%" alt="Telegram-mini-app"></picture></a>
+<br>
+<a href="https://github.com/SahinShazi/JavaScript-Book"><picture><source media="(max-width: 767px)" srcset="cards/JavaScript-Book-mobile.svg"><img src="cards/JavaScript-Book-row.svg" width="100%" alt="JavaScript-Book"></picture></a>
+<br>
+<a href="https://github.com/SahinShazi/JavaScript-Projects"><picture><source media="(max-width: 767px)" srcset="cards/JavaScript-Projects-mobile.svg"><img src="cards/JavaScript-Projects-row.svg" width="100%" alt="JavaScript-Projects"></picture></a>
+<br>
+<a href="https://github.com/SahinShazi/Machine-Learning-with-Python"><picture><source media="(max-width: 767px)" srcset="cards/Machine-Learning-with-Python-mobile.svg"><img src="cards/Machine-Learning-with-Python-row.svg" width="100%" alt="Machine-Learning-with-Python"></picture></a>
+<br>
+<a href="https://github.com/SahinShazi/JavaScript-learning"><picture><source media="(max-width: 767px)" srcset="cards/JavaScript-learning-mobile.svg"><img src="cards/JavaScript-learning-row.svg" width="100%" alt="JavaScript-learning"></picture></a>
 <!--END:TOP-->
 
 ## 🛠️ Tech Stack
