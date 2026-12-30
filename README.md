@@ -17,7 +17,7 @@
 I'm a **Frontend Developer** passionate about building modern, responsive websites. I love solving real-world problems, sharing knowledge publicly and collaborating on open-source projects.
 
 <!--START:SUMMARY-->
-**38** public projects · **6** stars · **10** languages
+**38** public projects · **7** stars · **10** languages
 <!--END:SUMMARY-->
 
 ## 🆕 Latest Projects
@@ -45,6 +45,8 @@ I'm a **Frontend Developer** passionate about building modern, responsive websit
 <br>
 <a href="https://github.com/SahinShazi/study-master-android"><picture><source media="(max-width: 767px)" srcset="cards/study-master-android-mobile.svg"><img src="cards/study-master-android-row.svg" width="100%" alt="study-master-android"></picture></a>
 <br>
+<a href="https://github.com/SahinShazi/speakwrite-native-android"><picture><source media="(max-width: 767px)" srcset="cards/speakwrite-native-android-mobile.svg"><img src="cards/speakwrite-native-android-row.svg" width="100%" alt="speakwrite-native-android"></picture></a>
+<br>
 <a href="https://github.com/SahinShazi/Telegram-mini-app"><picture><source media="(max-width: 767px)" srcset="cards/Telegram-mini-app-mobile.svg"><img src="cards/Telegram-mini-app-row.svg" width="100%" alt="Telegram-mini-app"></picture></a>
 <br>
 <a href="https://github.com/SahinShazi/JavaScript-Book"><picture><source media="(max-width: 767px)" srcset="cards/JavaScript-Book-mobile.svg"><img src="cards/JavaScript-Book-row.svg" width="100%" alt="JavaScript-Book"></picture></a>
@@ -52,8 +54,6 @@ I'm a **Frontend Developer** passionate about building modern, responsive websit
 <a href="https://github.com/SahinShazi/JavaScript-Projects"><picture><source media="(max-width: 767px)" srcset="cards/JavaScript-Projects-mobile.svg"><img src="cards/JavaScript-Projects-row.svg" width="100%" alt="JavaScript-Projects"></picture></a>
 <br>
 <a href="https://github.com/SahinShazi/Machine-Learning-with-Python"><picture><source media="(max-width: 767px)" srcset="cards/Machine-Learning-with-Python-mobile.svg"><img src="cards/Machine-Learning-with-Python-row.svg" width="100%" alt="Machine-Learning-with-Python"></picture></a>
-<br>
-<a href="https://github.com/SahinShazi/JavaScript-learning"><picture><source media="(max-width: 767px)" srcset="cards/JavaScript-learning-mobile.svg"><img src="cards/JavaScript-learning-row.svg" width="100%" alt="JavaScript-learning"></picture></a>
 <!--END:TOP-->
 
 ## 🛠️ Tech Stack
@@ -66,10 +66,10 @@ I'm a **Frontend Developer** passionate about building modern, responsive websit
 
 <!--START:LANGS-->
 ```text
-TypeScript   ████████░░░░░░░░░░░░░░░░░  34.0%
-Java         ███████░░░░░░░░░░░░░░░░░░  29.9%
-HTML         ███░░░░░░░░░░░░░░░░░░░░░░  12.8%
-JavaScript   ██░░░░░░░░░░░░░░░░░░░░░░░   9.1%
+TypeScript   ████████░░░░░░░░░░░░░░░░░  33.7%
+Java         ████████░░░░░░░░░░░░░░░░░  30.5%
+HTML         ███░░░░░░░░░░░░░░░░░░░░░░  12.7%
+JavaScript   ██░░░░░░░░░░░░░░░░░░░░░░░   9.0%
 CSS          █░░░░░░░░░░░░░░░░░░░░░░░░   4.7%
 Kotlin       █░░░░░░░░░░░░░░░░░░░░░░░░   4.2%
 Shell        █░░░░░░░░░░░░░░░░░░░░░░░░   3.6%
