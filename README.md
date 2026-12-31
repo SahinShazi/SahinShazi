@@ -59,21 +59,21 @@ I'm a **Frontend Developer** passionate about building modern, responsive websit
 ## 🛠️ Tech Stack
 
 <!--START:STACK-->
-<p align="center"><img src="https://skillicons.dev/icons?i=ts,java,html,js,css,kotlin,bash,py,git,github,vscode" alt="Tech stack" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=java,ts,html,js,css,kotlin,bash,py,git,github,vscode" alt="Tech stack" /></p>
 <!--END:STACK-->
 
 ## 💻 Languages Across My Projects
 
 <!--START:LANGS-->
 ```text
-TypeScript   ████████░░░░░░░░░░░░░░░░░  33.7%
-Java         ████████░░░░░░░░░░░░░░░░░  30.5%
-HTML         ███░░░░░░░░░░░░░░░░░░░░░░  12.7%
-JavaScript   ██░░░░░░░░░░░░░░░░░░░░░░░   9.0%
-CSS          █░░░░░░░░░░░░░░░░░░░░░░░░   4.7%
-Kotlin       █░░░░░░░░░░░░░░░░░░░░░░░░   4.2%
-Shell        █░░░░░░░░░░░░░░░░░░░░░░░░   3.6%
-PLpgSQL      ░░░░░░░░░░░░░░░░░░░░░░░░░   1.0%
+Java         █████████░░░░░░░░░░░░░░░░  36.2%
+TypeScript   ████████░░░░░░░░░░░░░░░░░  30.9%
+HTML         ███░░░░░░░░░░░░░░░░░░░░░░  11.6%
+JavaScript   ██░░░░░░░░░░░░░░░░░░░░░░░   8.3%
+CSS          █░░░░░░░░░░░░░░░░░░░░░░░░   4.3%
+Kotlin       █░░░░░░░░░░░░░░░░░░░░░░░░   3.8%
+Shell        █░░░░░░░░░░░░░░░░░░░░░░░░   3.3%
+PLpgSQL      ░░░░░░░░░░░░░░░░░░░░░░░░░   0.9%
 ```
 <!--END:LANGS-->
 
