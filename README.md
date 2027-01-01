@@ -66,8 +66,8 @@ I'm a **Frontend Developer** passionate about building modern, responsive websit
 
 <!--START:LANGS-->
 ```text
-Java         █████████░░░░░░░░░░░░░░░░  36.2%
-TypeScript   ████████░░░░░░░░░░░░░░░░░  30.9%
+Java         █████████░░░░░░░░░░░░░░░░  36.4%
+TypeScript   ████████░░░░░░░░░░░░░░░░░  30.8%
 HTML         ███░░░░░░░░░░░░░░░░░░░░░░  11.6%
 JavaScript   ██░░░░░░░░░░░░░░░░░░░░░░░   8.3%
 CSS          █░░░░░░░░░░░░░░░░░░░░░░░░   4.3%
